@@ -19,6 +19,12 @@
 
 - Check that affected figures agree across the report, charts, and CSVs. In the change summary, cite the official sources, report the verified results, and state what could not be verified.
 
+## Research workflow
+
+Use the [reviewed analysis harness](https://github.com/casruta/data-analysis-harness/tree/9d772574862a42ca96df398d34b33bb66ffe88b5) in `docs/`. Before research, follow the [tool-selection workflow](docs/TOOL_SELECTION.md) and the [public records guide](docs/PUBLIC_RECORDS.md). The root README is the public report. Check comparisons and interpretations with the [independent review workflow](docs/AGENT_WORKFLOW.md). Run `python -B docs/tools/check_release.py` to verify the harness itself.
+
+Create charts in Python using the [Velocity White Papers style](docs/DATA_VISUALIZATION_STYLE.md), including for exploration. Align bar values under their categories or in a right-hand column. Keep validated chart inputs separate from raw government records. Preserve the project's source registers and the distinction between per-resident expenses and per-pupil allocations.
+
 ## Presentation approval
 
 - Follow the [government-data analysis harness](docs/data-analysis-harness.md). Before creating or materially redesigning a chart, table, or other presentation, identify the intended audience and what the data supports. Propose viable formats, recommend one with a reason, and wait for the user's choice unless the audience and format are already specified.
