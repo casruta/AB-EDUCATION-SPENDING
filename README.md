@@ -8,7 +8,7 @@ Alberta’s total reported education spending rose from **$14.85 billion in 2018
 
 Revised provincial school operating allocations rose **4.6% per pupil after inflation** from 2024–25 to 2025–26, using preliminary enrolment for 2025–26. These figures show what the province allocated. Actual spending per pupil requires financial statements and enrolment counts for the same school authorities. [Allocation data and methods][methods]
 
-## How did population growth and inflation affect the spending comparison?
+## Spending per resident
 
 ![In 2025 dollars, Alberta’s education spending per resident fell from $4,209 in 2018–19 to $3,597 in 2025–26, down 14.6% overall, and rose slightly in the latest year.](plots/education_expense_per_resident.png)
 
@@ -18,7 +18,7 @@ Education spending fell from **$4,209 per resident in 2018–19 to $3,597 in 202
 
 Statistics Canada’s narrower measure of primary and secondary education spending in Alberta fell from **$2,529 per resident in reference year 2018** to a preliminary **$1,998 in 2025**, in 2025 dollars. This measure covers provincial and local governments and excludes fixed-asset purchases and depreciation. [Statistics Canada spending data][statcan-finance] · [Scope and fiscal-year convention][finance-notes]
 
-## How much did Alberta’s population grow?
+## Population growth
 
 ![Alberta added 213,763 residents in the year to June 2024, the peak year, and a preliminary 76,419 in the year to June 2026. Net international migration contributed most to the peak.](plots/population_growth_components.png)
 
@@ -26,7 +26,7 @@ Alberta added **745,673 residents** between July 2019 and July 2026, including *
 
 Across all Alberta school systems, September enrolment rose from **745,770 students in 2021 to a preliminary 836,301 in 2025**. The provincewide counts include more schools than the per-pupil comparisons. [Alberta student population, Tables 1–2][enrolment]
 
-## How did spending and allocations per pupil change?
+## Funding per pupil
 
 After inflation, expenses per pupil excluding amortization fell 9.1% from 2018–19 to 2021–22 and 1.3% across 79 continuing authorities from 2023–24 to 2024–25.
 
@@ -40,7 +40,7 @@ The 4.6% rise per pupil after inflation from 2024–25 to 2025–26 concerns rev
 
 Restated financial statements and changes in coverage limit comparisons across school years. The per-pupil figures cover public, separate, francophone and charter authorities, including Early Childhood Services and excluding both Lloydminster boards. [Historical expenses and allocation inputs](budget_data/education_evidence.csv) · [79-authority calculation and inputs][cohort-data] · [Independent review of the 79 authorities][cohort-review]
 
-## What evidence supports public claims about school funding?
+## School funding claims
 
 - Alberta’s claim of “record investment in education” refers to a plan for school operations excluding child care. Budget 2026 proposed **$10.755 billion**, **7.2%** above the prior-year forecast in current dollars when the province tabled the budget. Full-year 2026–27 actual spending and inflation-adjusted expense per pupil are pending. [Government announcement][announcement] · [Budget 2026, pp. 78–79][budget]
 - The Alberta Teachers’ Association based its “bottom of the national list for per-student funding” claim on **2022–23 school-board operating spending per student**. A more recent ranking needs spending and enrolment figures that cover the same public schools in each province, a common reference year and consistent treatment of capital. Statistics Canada says funding structures and fiscal periods differ across provinces. Some of Newfoundland and Labrador’s 2023–24 school-board data are estimates. [ATA statement][ata] · [Statistics Canada comparability note][school-board-comparability]
