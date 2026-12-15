@@ -12,7 +12,7 @@ Revised provincial school operating allocations rose **4.6% per pupil after infl
 
 ![In 2025 dollars, Alberta’s education spending per resident fell from $4,209 in 2018–19 to $3,597 in 2025–26, down 14.6% overall, and rose slightly in the latest year.](plots/education_expense_per_resident.png)
 
-Alberta’s fiscal-year population rose 17.1% and consumer prices rose 22.5% from 2018–19 to 2025–26. Together, those increases meant spending in current dollars had to rise 43.45% to maintain purchasing power per resident.
+With Alberta’s fiscal-year population up 17.1% and consumer prices up 22.5%, spending in current dollars had to rise 43.45% to maintain purchasing power per resident from 2018–19 to 2025–26.
 
 Education spending fell from **$4,209 per resident in 2018–19 to $3,597 in 2025–26**, measured in 2025 dollars. Spending per resident rose 1.6% after inflation in the final year alone. The province cautions that its historical figures are “not strictly comparable due to numerous accounting policy changes over time.” [Provincial fiscal summary][accounts] · [Chart values and calculations (CSV)](budget_data/education_per_resident.csv) · [Download chart (SVG)](plots/education_expense_per_resident.svg)
 
@@ -28,7 +28,9 @@ Across all Alberta school systems, September enrolment rose from **745,770 stude
 
 ## How did spending and allocations per pupil change?
 
-After inflation, expenses per pupil excluding amortization fell 9.1% from 2018–19 to 2021–22 and 1.3% across 79 continuing authorities from 2023–24 to 2024–25. The 4.6% rise for 2025–26 concerns allocations only.
+After inflation, expenses per pupil excluding amortization fell 9.1% from 2018–19 to 2021–22 and 1.3% across 79 continuing authorities from 2023–24 to 2024–25.
+
+The 4.6% rise per pupil after inflation from 2024–25 to 2025–26 concerns revised operating allocations only.
 
 | Measure | School years compared | Change after inflation |
 |---|---|---:|
