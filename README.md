@@ -1,36 +1,58 @@
 # Has Alberta’s education spending kept pace with population growth?
 
-## Executive summary
+## Abstract
 
-Per resident, Alberta spent **4.7% more in current dollars and 14.6% less after inflation** on schools and post-secondary education in 2025–26 than in 2018–19. Changes in provincial accounting policies limit comparisons across fiscal years.
+Alberta’s education spending grew faster than its population between 2018–19 and 2025–26. Once we adjusted for inflation, however, **spending per resident fell 14.6%**. We compared provincial spending on schools and post-secondary education with population and prices for each fiscal year. For schools, we also measured how much authorities spent per pupil and how much the province allocated per pupil.
 
-Alberta’s total reported education spending rose from **$14.85 billion in 2018–19 to $18.20 billion in 2025–26** in current Canadian dollars. The baseline was the last full fiscal year before the United Conservative Party (UCP) took office. The evidence check took place on December 1, 2026. [Alberta Annual Report 2025–26, p. 12][accounts] · [Audited statement, p. 26][operations]
+## Key findings
 
-Revised provincial school operating allocations rose **4.6% per pupil after inflation** from 2024–25 to 2025–26, using preliminary enrolment for 2025–26. These figures show what the province allocated. Actual spending per pupil requires financial statements and enrolment counts for the same school authorities. [Allocation data and methods][methods]
+- Spending per resident rose **4.7% in current dollars** over the seven years.
+- Across 79 school authorities, expenses per pupil excluding amortization fell **1.3% after inflation** from 2023–24 to 2024–25.
+- Revised operating allocations per pupil rose **4.6% after inflation** from 2024–25 to 2025–26, using preliminary enrolment for 2025–26. [Allocation data and methods][methods]
 
-## Spending per resident
+## Introduction
+
+Population growth and rising prices both affect how much a larger education budget can buy. We use 2018–19 as the baseline because it was the last full fiscal year before the United Conservative Party took office. The provincial comparison counts every resident. The school comparison counts only pupils enrolled in the authorities whose finances we measured.
+
+## Data sources
+
+Alberta’s annual report supplies provincial expenses. The province changed its accounting policies over the study period. Statistics Canada supplies the quarterly population estimates and the monthly consumer price index (CPI). [Alberta Annual Report 2025–26, p. 12][accounts] · [Audited statement, p. 26][operations] · [Quarterly population][quarterly-pop] · [Monthly CPI][monthly-cpi]
+
+The per-pupil figures cover public, separate, francophone and charter authorities, including Early Childhood Services and excluding both Lloydminster boards. [Historical expenses and allocation inputs](budget_data/education_evidence.csv) · [79-authority calculation and inputs][cohort-data] · [Independent review of the 79 authorities][cohort-review]
+
+## Statistical methods
+
+We divided annual education expenses by the average of the four quarterly population estimates for each April–March fiscal year. To express the result in 2025 dollars, we multiplied it by the ratio of the 2025 average CPI to that fiscal year’s average CPI. This adjustment measures general purchasing power. [Fiscal methods](docs/FISCAL_METHODS.md)
+
+For each school year we divided expenses or allocations by the corresponding enrolment and used the September–August CPI. We calculated each percentage change by dividing the difference between the two amounts by the earlier amount and multiplying by 100. [Per-pupil methods][methods]
+
+To measure how much spending had to grow to maintain purchasing power per resident, we multiplied the population growth factor by the price growth factor. Each factor equals the final value divided by the initial value.
+
+## Results
+
+### Spending per resident
+
+Alberta’s total reported education spending rose from **$14.85 billion in 2018–19 to $18.20 billion in 2025–26** in current Canadian dollars.
 
 ![In 2025 dollars, Alberta’s education spending per resident fell from $4,209 in 2018–19 to $3,597 in 2025–26, down 14.6% overall, and rose slightly in the latest year.](plots/education_expense_per_resident.png)
 
-With Alberta’s fiscal-year population up 17.1% and consumer prices up 22.5%, spending in current dollars had to rise 43.45% to maintain purchasing power per resident from 2018–19 to 2025–26.
+**Figure 1.** With Alberta’s fiscal-year population up 17.1% and consumer prices up 22.5%, spending in current dollars had to rise 43.45% to maintain purchasing power per resident from 2018–19 to 2025–26. [Provincial fiscal summary][accounts] · [Chart values and calculations (CSV)](budget_data/education_per_resident.csv) · [Download chart (SVG)](plots/education_expense_per_resident.svg)
 
-Education spending fell from **$4,209 per resident in 2018–19 to $3,597 in 2025–26**, measured in 2025 dollars. Spending per resident rose 1.6% after inflation in the final year alone. The province cautions that its historical figures are “not strictly comparable due to numerous accounting policy changes over time.” [Provincial fiscal summary][accounts] · [Chart values and calculations (CSV)](budget_data/education_per_resident.csv) · [Download chart (SVG)](plots/education_expense_per_resident.svg)
+Education spending fell from **$4,209 per resident in 2018–19 to $3,597 in 2025–26**, measured in 2025 dollars. Spending per resident rose 1.6% after inflation in the final year alone.
 
 Statistics Canada’s narrower measure of primary and secondary education spending in Alberta fell from **$2,529 per resident in reference year 2018** to a preliminary **$1,998 in 2025**, in 2025 dollars. This measure covers provincial and local governments and excludes fixed-asset purchases and depreciation. [Statistics Canada spending data][statcan-finance] · [Scope and fiscal-year convention][finance-notes]
 
-## Population growth
+### Population growth
 
 ![Alberta added 213,763 residents in the year to June 2024, the peak year, and a preliminary 76,419 in the year to June 2026. Net international migration contributed most to the peak.](plots/population_growth_components.png)
 
-Alberta added **745,673 residents** between July 2019 and July 2026, including **388,206 residents** in the two years to July 2024. Net international migration accounted for **68.8%** of the two-year gain, net migration from other provinces accounted for **22.6%**, and births minus deaths accounted for **8.6%**. [Statistics Canada population release][population-release] · [Chart data][migration-data]
+**Figure 2.** Alberta added **745,673 residents** between July 2019 and July 2026, including **388,206 residents** in the two years to July 2024. Net international migration accounted for **68.8%** of the two-year gain, net migration from other provinces accounted for **22.6%**, and births minus deaths accounted for **8.6%**. [Statistics Canada population release][population-release] · [Chart data][migration-data]
 
 Across all Alberta school systems, September enrolment rose from **745,770 students in 2021 to a preliminary 836,301 in 2025**. The provincewide counts include more schools than the per-pupil comparisons. [Alberta student population, Tables 1–2][enrolment]
 
-## Funding per pupil
+### Funding per pupil
 
-After inflation, expenses per pupil excluding amortization fell 9.1% from 2018–19 to 2021–22 and 1.3% across 79 continuing authorities from 2023–24 to 2024–25.
-
-The 4.6% rise per pupil after inflation from 2024–25 to 2025–26 concerns revised operating allocations only.
+School authorities spent less per pupil after inflation in both expense comparisons. The final row shows the percentage change in the amount the province allocated for operations, which is a separate measure from what schools spent.
 
 | Measure | School years compared | Change after inflation |
 |---|---|---:|
@@ -38,19 +60,15 @@ The 4.6% rise per pupil after inflation from 2024–25 to 2025–26 concerns rev
 | Reported expenses excluding amortization, 79 continuing authorities | 2023–24 to 2024–25 | −1.3% |
 | Revised provincial operating allocations, preliminary later enrolment | 2024–25 to 2025–26 | +4.6% |
 
-Restated financial statements and changes in coverage limit comparisons across school years. The per-pupil figures cover public, separate, francophone and charter authorities, including Early Childhood Services and excluding both Lloydminster boards. [Historical expenses and allocation inputs](budget_data/education_evidence.csv) · [79-authority calculation and inputs][cohort-data] · [Independent review of the 79 authorities][cohort-review]
+### School funding measures
 
-## School funding claims
+Alberta’s Budget 2026 proposed **$10.755 billion** for school operations excluding child care. In current dollars this was **7.2%** above the prior-year forecast at the time of the budget. [Government announcement][announcement] · [Budget 2026, pp. 78–79][budget]
 
-- Alberta’s claim of “record investment in education” refers to a plan for school operations excluding child care. Budget 2026 proposed **$10.755 billion**, **7.2%** above the prior-year forecast in current dollars when the province tabled the budget. Full-year 2026–27 actual spending and inflation-adjusted expense per pupil are pending. [Government announcement][announcement] · [Budget 2026, pp. 78–79][budget]
-- The Alberta Teachers’ Association based its “bottom of the national list for per-student funding” claim on **2022–23 school-board operating spending per student**. A more recent ranking needs spending and enrolment figures that cover the same public schools in each province, a common reference year and consistent treatment of capital. Statistics Canada says funding structures and fiscal periods differ across provinces. Some of Newfoundland and Labrador’s 2023–24 school-board data are estimates. [ATA statement][ata] · [Statistics Canada comparability note][school-board-comparability]
-- The Calgary Board of Education says the old grant formula “causes funded enrolment to lag actual enrolment for growing school divisions.” Starting in 2025–26, most grants use **30% of the current school year’s enrolment estimate and 70% of the next school year’s projected enrolment**. The Calgary board reported a modest effect on its finances after a separate growth grant ended. Publishing actual enrolment, funded enrolment and the dates of funding adjustments for each board would show where gaps persist. [Calgary Board of Education, Appendix I][cbe] · [Alberta funding model][funding-model]
+The Alberta Teachers’ Association’s provincial ranking used **school-board operating spending per student in 2022–23**. Statistics Canada reports that funding structures and fiscal periods vary by province. [ATA statement][ata] · [Statistics Canada comparability note][school-board-comparability]
 
-## Sources and reproduction
+Most grants use a weighted enrolment figure starting in 2025–26. The province adds **30% of the current school year’s estimated enrolment and 70% of the following year’s projected enrolment**. [Calgary Board of Education, Appendix I][cbe] · [Alberta funding model][funding-model]
 
-The spending chart matches population and prices to Alberta’s April–March fiscal year to compare spending per resident in 2025 dollars. The [current fiscal methodology](docs/FISCAL_METHODS.md) uses a four-quarter population average and monthly consumer price index (CPI) data from Statistics Canada. The per-pupil comparisons use matched enrolment and September–August CPI.
-
-The CPI adjustment measures general purchasing power, which can change at a different rate from schools’ own costs. [Quarterly population][quarterly-pop] · [Monthly CPI][monthly-cpi] · [Per-pupil methods and historical context][methods]
+## Reproducibility
 
 Build the figures and data tables offline after installing the pinned packages. An explicit output directory also receives a copy of this README. [October report and supporting evidence][october-report]
 
@@ -60,9 +78,11 @@ python -m unittest discover -v
 python generate_all_charts.py --output-dir validation-output
 ```
 
-## Contributor workflow
+Compare the generated charts and CSV files with the published values. See [AGENTS.md](AGENTS.md) for verification steps.
 
-Contributors must verify each figure against official Government of Canada or Government of Alberta data and flag any figure they cannot reproduce. Read [AGENTS.md](AGENTS.md) before editing. For changes to data, calculations or charts, run the commands above and check that the affected figures agree across the report, charts and CSVs.
+## Disclosures
+
+The evidence check took place on December 1, 2026. We used AI assistance to organize and edit this report.
 
 [accounts]: https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/3d001693-e3c4-47ac-824c-604440df2eb0/download/goa-annual-report-2025-2026.pdf#page=14
 [operations]: https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/3d001693-e3c4-47ac-824c-604440df2eb0/download/goa-annual-report-2025-2026.pdf#page=28
