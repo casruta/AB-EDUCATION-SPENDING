@@ -9,7 +9,7 @@
 
 ## Scope and verification
 
-- Start with [Sources and reproduction](README.md#sources-and-reproduction) and follow its methodology links. Make only the requested changes. Flag unrelated issues separately; ask before changing an out-of-scope data source or method.
+- Start with [Reproducibility](README.md#reproducibility) and follow its methodology links. Make only the requested changes. Flag unrelated issues separately; ask before changing an out-of-scope data source or method.
 - For changes to data, calculations, or charts, install the pinned dependencies as described in the README and run:
 
   ```bash
@@ -21,7 +21,7 @@
 
 ## Research workflow
 
-Use the [reviewed analysis harness](https://github.com/casruta/data-analysis-harness/tree/0954af473a047c609f1c22851d4a66c99f756716) in `docs/`. Before research, follow the [tool-selection workflow](docs/TOOL_SELECTION.md) and the [public records guide](docs/PUBLIC_RECORDS.md). The root README is the public report. Check comparisons and interpretations with the [independent review workflow](docs/AGENT_WORKFLOW.md). Run `python -B docs/tools/check_release.py` to verify the harness itself.
+Use the [reviewed analysis harness](https://github.com/casruta/DATA-HARNESS/tree/2bb18c03008df3d5050ce65520161edcb7715290) in `docs/`. Before research, follow the [tool-selection workflow](docs/TOOL_SELECTION.md) and the [public records guide](docs/PUBLIC_RECORDS.md). The root README is the public report. Check comparisons and interpretations with the [independent review workflow](docs/AGENT_WORKFLOW.md). Run `python -B docs/tools/check_release.py` to verify the harness itself.
 
 Create charts in Python using the [Velocity White Papers style](docs/DATA_VISUALIZATION_STYLE.md), including for exploration. Align bar values under their categories or in a right-hand column. Keep validated chart inputs separate from raw government records. Preserve the project's source registers and the distinction between per-resident expenses and per-pupil allocations.
 
@@ -36,3 +36,5 @@ Create charts in Python using the [Velocity White Papers style](docs/DATA_VISUAL
 - Rerun the failing check after each fix. Allow at most two corrective attempts per task; when the targeted check passes, run the applicable full validation before handing back the change.
 - Stop immediately if an official source is missing, sources or inputs disagree, the fix would require changing data or methodology outside the approved scope, or a test would have to be weakened or bypassed. Report the failure and the evidence needed to resolve it. Do not silently revise inputs, weaken a test, or merge to make a check pass.
 - The [headline evidence record](docs/research/headline_evidence.json) covers the real education expense change per resident. Automated checks compare it with retained inputs; a human reviewer must confirm changed source values or methodology against the original government publications before merge. A passing check alone is not source verification.
+
+Follow the [data report standard](docs/PLAIN_LANGUAGE.md#data-report-structure) for the research README. Preserve its length and explain calculations under Statistical methods. Run `python -B docs/tools/check_structure.py README.md` before publishing.

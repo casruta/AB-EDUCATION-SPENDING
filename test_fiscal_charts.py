@@ -60,14 +60,16 @@ class FiscalChartTests(unittest.TestCase):
             self.assertTrue(all(to_hex(t.get_color()) == CHART_MUTED for t in ax.get_xticklabels()))
 
     def assert_real_spending_headline(self, markdown, index_change):
-        summary = markdown.partition("## Executive summary\n")[2].partition("\n## ")[0]
-        matches = re.findall(r"(\d+\.\d% (?:more|less)) after inflation\*\*", summary)
-        self.assertEqual(
-            len(matches), 1, "Expected one real spending-per-resident claim in the README executive summary"
+        abstract = markdown.partition("## Abstract\n")[2].partition("\n## ")[0]
+        matches = re.findall(
+            r"adjusted for inflation[^.\n]*?\*\*spending per resident (fell|rose) (\d+\.\d%)\*\*", abstract
         )
-        direction = "less" if index_change < 0 else "more"
-        expected = f"{abs(index_change):.1f}% {direction}"
-        actual = matches[0]
+        self.assertEqual(
+            len(matches), 1, "Expected one real spending-per-resident claim in the README abstract"
+        )
+        direction = "fell" if index_change < 0 else "rose"
+        expected = f"{direction} {abs(index_change):.1f}%"
+        actual = " ".join(matches[0])
         self.assertEqual(
             actual, expected,
             f"README real spending per resident: expected {expected}, found {actual}",
@@ -80,8 +82,8 @@ class FiscalChartTests(unittest.TestCase):
         self.assert_real_spending_headline(markdown, index_change)
 
     def test_readme_real_spending_headline_rejects_wrong_rounding(self):
-        markdown = "## Executive summary\nPer resident, that was **4.7% more in current dollars and 14.7% less after inflation**.\n"
-        with self.assertRaisesRegex(AssertionError, r"expected 14\.6% less, found 14\.7% less"):
+        markdown = "## Abstract\nOnce we adjusted for inflation, however, **spending per resident fell 14.7%**.\n"
+        with self.assertRaisesRegex(AssertionError, r"expected fell 14\.6%, found fell 14\.7%"):
             self.assert_real_spending_headline(markdown, -14.5517437003)
 
     def assert_headline_evidence(self, evidence, fiscal):
