@@ -9,10 +9,11 @@
 
 ## Scope and verification
 
-- Start with [Reproducibility](README.md#reproducibility) and follow its methodology links. Make only the requested changes. Flag unrelated issues separately; ask before changing an out-of-scope data source or method.
-- For changes to data, calculations, or charts, install the pinned dependencies as described in the README and run:
+- Start with [Statistical methods](README.md#statistical-methods) and follow its methodology links. Make only the requested changes. Flag unrelated issues separately; ask before changing an out-of-scope data source or method.
+- For changes to data, calculations, or charts, run these commands from the repository root.
 
   ```bash
+  python -m pip install -r requirements.txt -c constraints.txt
   python -m unittest discover -v
   python generate_all_charts.py --output-dir validation-output
   ```
@@ -21,7 +22,7 @@
 
 ## Research workflow
 
-Use the [reviewed analysis harness](https://github.com/casruta/DATA-HARNESS/tree/2bb18c03008df3d5050ce65520161edcb7715290) in `docs/`. Before research, follow the [tool-selection workflow](docs/TOOL_SELECTION.md) and the [public records guide](docs/PUBLIC_RECORDS.md). The root README is the public report. Check comparisons and interpretations with the [independent review workflow](docs/AGENT_WORKFLOW.md). Run `python -B docs/tools/check_release.py` to verify the harness itself.
+Use the [reviewed analysis harness](https://github.com/casruta/DATA-HARNESS/tree/5941b334e08571747b5de70d1709d335ba4a6e26) in `docs/`. Before research, follow the [tool-selection workflow](docs/TOOL_SELECTION.md) and the [public records guide](docs/PUBLIC_RECORDS.md). The root README is the public report. Check comparisons and interpretations with the [independent review workflow](docs/AGENT_WORKFLOW.md). Run `python -B docs/tools/check_release.py` to verify the harness itself.
 
 Create charts in Python using the [Velocity White Papers style](docs/DATA_VISUALIZATION_STYLE.md), including for exploration. Align bar values under their categories or in a right-hand column. Keep validated chart inputs separate from raw government records. Preserve the project's source registers and the distinction between per-resident expenses and per-pupil allocations.
 
