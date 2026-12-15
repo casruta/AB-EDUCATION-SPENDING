@@ -68,18 +68,6 @@ The Alberta Teachers’ Association’s provincial ranking used **school-board o
 
 Most grants use a weighted enrolment figure starting in 2025–26. The province adds **30% of the current school year’s estimated enrolment and 70% of the following year’s projected enrolment**. [Calgary Board of Education, Appendix I][cbe] · [Alberta funding model][funding-model]
 
-## Reproducibility
-
-Build the figures and data tables offline after installing the pinned packages. An explicit output directory also receives a copy of this README. [October report and supporting evidence][october-report]
-
-```bash
-python -m pip install -r requirements.txt -c constraints.txt
-python -m unittest discover -v
-python generate_all_charts.py --output-dir validation-output
-```
-
-Compare the generated charts and CSV files with the published values. See [AGENTS.md](AGENTS.md) for verification steps.
-
 ## Disclosures
 
 The evidence check took place on December 1, 2026. We used AI assistance to organize and edit this report.
@@ -102,4 +90,3 @@ The evidence check took place on December 1, 2026. We used AI assistance to orga
 [funding-model]: https://www.alberta.ca/k-to-12-education-funding-model
 [quarterly-pop]: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901
 [monthly-cpi]: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401
-[october-report]: https://github.com/casruta/AB-Population-Increase-vs-Education-Spending/blob/a61ab886a14de3b63f3381af8e3226427a584cf6/README.md
