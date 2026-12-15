@@ -1,4 +1,4 @@
-# How did Alberta’s education spending per resident change from 2018–19 to 2025–26?
+# Has Alberta’s education spending kept pace with population growth?
 
 ## Executive summary
 
