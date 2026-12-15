@@ -4,32 +4,26 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 from matplotlib.figure import Figure
+from matplotlib.backends.backend_agg import FigureCanvasAgg
+from matplotlib import font_manager, rc_params_from_file
+from docs.tools.chart_labels import aligned_values, check_labels
 from matplotlib.ticker import MultipleLocator, StrMethodFormatter
 import pandas as pd
 
-from report_analysis import REPORT_STYLE, ROOT
+from report_analysis import ROOT
 
-
-# Shared theme for the figures embedded in the public GitHub README.
-CHART_BG = "#0d1117"
-CHART_TEXT = "#e6edf3"
-CHART_MUTED = "#aebbc8"
-CHART_GRID = "#30363d"
-CHART_TEAL = "#5ad9c8"
-CHART_BLUE = "#79b8ff"
-CHART_GOLD = "#f2cc60"
-GITHUB_CHART_STYLE = {
-    **REPORT_STYLE,
-    "figure.facecolor": CHART_BG,
-    "axes.facecolor": CHART_BG,
-    "savefig.facecolor": CHART_BG,
-    "axes.edgecolor": CHART_GRID,
-    "axes.labelcolor": CHART_TEXT,
-    "text.color": CHART_TEXT,
-    "xtick.color": CHART_MUTED,
-    "ytick.color": CHART_MUTED,
-    "legend.labelcolor": CHART_TEXT,
-}
+for font in sorted((ROOT / "docs/fonts").glob("*.ttf")):
+    font_manager.fontManager.addfont(font)
+GITHUB_CHART_STYLE = dict(rc_params_from_file(
+    ROOT / "docs/styles/velocity.mplstyle", use_default_template=False
+))
+# Reserve explicit space for the source lines and the aligned totals.
+GITHUB_CHART_STYLE.update({"figure.constrained_layout.use": False, "svg.hashsalt": "education"})
+CHART_BG = "#f7f4ed"
+CHART_TEXT = "#0b0c0f"
+CHART_MUTED = "#5e5f66"
+CHART_GRID = "#d8d1c2"
+NAVY, RUST, GREEN = "#1a3a6e", "#b23f15", "#356b4f"
 
 CPI_2025 = 172.2
 MIGRATION_COMPONENTS = [
@@ -125,20 +119,26 @@ def load_population_components(root=ROOT):
 
 
 def _figure(title, subtitle):
-    fig = Figure(figsize=(10, 4.85), facecolor=CHART_BG)
-    fig.text(.045, .92, title, fontsize=22, weight="bold", color=CHART_TEXT)
-    fig.text(.045, .855, subtitle, fontsize=12.5, color=CHART_MUTED)
+    fig = Figure(figsize=(6.4, 5.5), facecolor=CHART_BG)
+    FigureCanvasAgg(fig)
+    fig.text(.035, .915, title, fontsize=18.72, weight="bold", color=CHART_TEXT)
+    fig.text(.035, .85, subtitle, fontsize=11.52, color=CHART_MUTED)
     ax = fig.subplots()
     ax.set_facecolor(CHART_BG)
-    ax.grid(axis="y", color=CHART_GRID, linewidth=.85)
+    ax.grid(axis="y", color=CHART_GRID, linewidth=.6)
     ax.set_axisbelow(True)
-    ax.tick_params(axis="both", length=0, labelsize=11.5, pad=8, labelcolor=CHART_MUTED)
+    ax.tick_params(axis="both", length=0, labelsize=10.8, pad=6, labelcolor=CHART_MUTED)
     for side in ("left", "right", "top"):
         ax.spines[side].set_visible(False)
     ax.spines["bottom"].set_color(CHART_GRID)
     return fig, ax
 
 
+def _source(fig, text):
+    fig.text(.035, .04, text, fontfamily="monospace", fontsize=9.36, color=CHART_MUTED)
+
+
+@plt.rc_context(GITHUB_CHART_STYLE)
 def _spending_figure(fiscal):
     values = fiscal["education_2025_dollars_per_resident"]
     years = fiscal["year"]
@@ -149,15 +149,15 @@ def _spending_figure(fiscal):
         if change else f"Unchanged from {fiscal.period.iloc[0]}"
     )
     fig, ax = _figure(
-        "Alberta education spending per resident",
-        "Provincial expenses for schools and post-secondary, in 2025 dollars",
+        "Alberta’s education spending per resident",
+        "Schools and post-secondary education in 2025 Canadian dollars",
     )
-    fig.subplots_adjust(left=.105, right=.96, top=.74, bottom=.205)
-    colour = CHART_TEAL
-    ax.plot(years, values, color=colour, marker="o", linewidth=3.0, markersize=6,
+    fig.subplots_adjust(left=.14, right=.96, top=.725, bottom=.23)
+    colour = NAVY
+    ax.plot(years, values, color=colour, marker="o", linewidth=1.6, markersize=4.5,
             markeredgecolor=CHART_BG, markeredgewidth=1.1, zorder=3)
     ax.margins(x=.060, y=.23)
-    ax.set_xticks(years, fiscal.period, fontsize=11.5)
+    ax.set_xticks(years, fiscal.period, rotation=30, ha="right")
     ax.yaxis.set_major_locator(MultipleLocator(250))
     ax.yaxis.set_major_formatter(StrMethodFormatter("${x:,.0f}"))
 
@@ -166,54 +166,53 @@ def _spending_figure(fiscal):
             f"${values.iloc[position]:,.0f}",
             (years.iloc[position], values.iloc[position]),
             xytext=(0, 11), textcoords="offset points", ha=alignment,
-            color=CHART_TEXT, fontsize=14, fontweight="bold",
+            color=CHART_TEXT, fontsize=10.8,
         )
-    fig.text(.96, .772, comparison, ha="right", fontsize=13, color=colour, fontweight="bold")
-    fig.text(.105, .091, "Sources: Alberta annual report; Statistics Canada population and CPI.",
-             fontsize=11, color=CHART_MUTED)
-    fig.text(.105, .047, "Accounting changes limit comparisons across years. Figures are per resident, not per student.",
-             fontsize=11, color=CHART_MUTED)
+    fig.text(.035, .79, f"{fiscal.period.iloc[-1]} spending was " + comparison, fontsize=10.8, color=CHART_TEXT)
+    _source(fig, "Alberta annual report · Statistics Canada population and CPI\n"
+                 "Accounting changes limit comparisons across years.")
     return fig
 
 
 def _spending_chart(fiscal, target):
     fig = _spending_figure(fiscal)
-    fig.savefig(target, dpi=160, facecolor=CHART_BG)
+    fig.savefig(target, dpi=200, facecolor=CHART_BG)
     fig.savefig(Path(target).with_suffix(".svg"), metadata={"Date": None}, facecolor=CHART_BG)
 
 
+@plt.rc_context(GITHUB_CHART_STYLE)
 def _population_figure(rows):
     fig, ax = _figure(
-        "Alberta’s population growth slowed after 2023–24",
-        "Change in residents by component, July through June",
+        "Population growth in Alberta",
+        "Residents added from July to June by source of growth",
     )
-    fig.subplots_adjust(left=.105, right=.96, top=.70, bottom=.205)
+    fig.subplots_adjust(left=.15, right=.96, top=.665, bottom=.24)
     x = range(len(rows))
     bottom = pd.Series(0, index=rows.index)
     labels = ["Net international migration", "Net interprovincial migration", "Births minus deaths"]
-    colors = [CHART_TEAL, CHART_BLUE, CHART_GOLD]
+    colors = [NAVY, RUST, GREEN]
     for column, label, color, hatch in zip(MIGRATION_COMPONENTS, labels, colors, ["", "///", ".."]):
         ax.bar(x, rows[column], bottom=bottom, label=label, width=.57,
                color=color, edgecolor=CHART_BG, linewidth=.8, hatch=hatch)
         bottom += rows[column]
-    for position, total in enumerate(rows["Population growth"]):
-        ax.text(position, total + 4200, f"{total:,}", ha="center", va="bottom", fontsize=12, weight="bold")
-
     periods = [f"{period[:4]}–{period[-2:]}" for period in rows.period]
     periods[-1] += "*"
     ax.set_xticks(x, periods)
     ax.set_ylim(0, 240000)
     ax.set_yticks([0, 50000, 100000, 150000, 200000])
     ax.yaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
-    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.038), ncols=3, frameon=False,
-              fontsize=11.2, labelcolor=CHART_TEXT)
-    fig.text(.105, .075, "* Preliminary for 2025–26. Statistics Canada, September 2026 population estimates.",
-             fontsize=11, color=CHART_MUTED)
+    ax.legend(loc="lower left", bbox_to_anchor=(-.15, 1.025), ncols=2, frameon=False,
+              fontsize=10.8, labelcolor=CHART_TEXT)
+    _source(fig, "* Preliminary for 2025–26.\nStatistics Canada · September 2026 population estimates")
+    totals = aligned_values(ax, x, rows["Population growth"], signed=False, decimals=0, offset=30)
+    for label, value in zip(totals, rows["Population growth"]):
+        label.set_text(f"{value:,}")
+    check_labels(fig, totals)
     return fig
 
 
 def _population_chart(rows, target):
-    _population_figure(rows).savefig(target, dpi=160, facecolor=CHART_BG)
+    _population_figure(rows).savefig(target, dpi=200, facecolor=CHART_BG)
 
 
 @plt.rc_context(GITHUB_CHART_STYLE)

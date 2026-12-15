@@ -1,6 +1,6 @@
 # Education spending presentation pilot
 
-**Status: public README option selected.** This document retains the design decision and alternatives. The public chart is linked in the [report](../README.md#education-spending-per-resident); other formats were not requested.
+**Status: public README option selected.** This document retains the design decision and alternatives. The public chart is linked in the [report](../README.md#how-did-population-growth-and-inflation-affect-the-spending-comparison); other formats were not requested.
 
 ## Question and evidence
 
@@ -11,7 +11,7 @@ Alberta cautions that historical figures are not strictly comparable because of 
 ## Options for review
 
 1. **Public readers: one line chart, recommended.** Plot the existing real spending-per-resident series for 2018–19 to 2025–26. Label the endpoints **$4,209** and **$3,597** in 2025 dollars, state **−14.6%** over the full period, and link the exact CSV beside the figure. This makes the baseline and intervening years visible; it does not answer whether a particular school system received more per pupil.
-2. **Policy staff: two separate panels.** Use the per-resident trend in the first panel and the [per-pupil comparisons](../README.md#spending-and-allocations-per-pupil) as a compact table in the second. Label which values are reported expenses and which are allocations, the covered authorities and periods, and any preliminary status. Do not connect measures or present them on a shared axis. This supports scope comparisons but takes more space.
+2. **Policy staff: two separate panels.** Use the per-resident trend in the first panel and the [per-pupil comparisons](../README.md#how-did-spending-and-allocations-per-pupil-change) as a compact table in the second. Label which values are reported expenses and which are allocations, the covered authorities and periods, and any preliminary status. Do not connect measures or present them on a shared axis. This supports scope comparisons but takes more space.
 3. **Analysts: source-linked evidence table, no new chart.** Make fiscal period, dollars, denominator, expense scope, status, and source locators explicit. Link the machine-readable CSV and [headline evidence record](research/headline_evidence.json). Best for reproduction and exact values; less useful for seeing the trend at a glance.
 
 ## Acceptance checks after approval
