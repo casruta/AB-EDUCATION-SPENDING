@@ -21,3 +21,13 @@ The reviewer asked for the purchasing-power threshold in the opening sentence of
 > From 2018–19 to 2025–26, Alberta needed a 43.45% rise in nominal education spending to keep purchasing power per resident steady as population and prices grew. Actual spending per resident rose 4.7% in current dollars but fell 14.6% after inflation. Real expenses per pupil excluding amortization fell 9.1% from 2018–19 to 2021–22 and 1.3% across 79 continuing authorities from 2023–24 to 2024–25. The subsequent 4.6% rise was in revised operating allocations per pupil, with preliminary enrolment.
 
 The reader found the revised comparisons clear. Multiplying the population ratio (5,035,320.75 ÷ 4,301,173.25) by the price ratio (173.05 ÷ 141.225) gives 1.4344989, consistent with the 43.45% threshold after rounding.
+
+## Attribution review in English and French
+
+An independent AI reader read the numbered openings first.
+
+> Alberta’s reported education spending per resident fell 14.6% after inflation from 2018–19 to 2025–26, while shorter per-pupil comparisons measure different things, with actual expenses falling and revised allocations rising in successive years using preliminary 2025–26 enrolment.
+
+The reader asked which authorities the two comparisons included. The abstract now identifies schools and post-secondary institutions. The findings distinguish the 79 continuing authorities from the annual lists that the Alberta government used for allocations. The reader checked the revised passages and confirmed that the scope and preliminary count were clear.
+
+A separate AI verifier checked both editions against the [fiscal methods](../FISCAL_METHODS.md), [per-pupil methods](../CURRENT_METHODS.md), [allocation schedule](../research/refresh-finance/allocation_roster_2026.json) and [matched statements](../research/refresh-finance/comparative79_research.json). The two Edmonton divisions are examples in the 79-authority comparison. Both Lloydminster divisions were excluded because funding and enrolment can cross provincial boundaries. The French text distinguishes reported expenses from inflation-adjusted amounts. No figures, calculations or source periods changed.
