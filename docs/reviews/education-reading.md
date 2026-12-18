@@ -31,3 +31,11 @@ An independent AI reader read the numbered openings first.
 The reader asked which authorities the two comparisons included. The abstract now identifies schools and post-secondary institutions. The findings distinguish the 79 continuing authorities from the annual lists that the Alberta government used for allocations. The reader checked the revised passages and confirmed that the scope and preliminary count were clear.
 
 A separate AI verifier checked both editions against the [fiscal methods](../FISCAL_METHODS.md), [per-pupil methods](../CURRENT_METHODS.md), [allocation schedule](../research/refresh-finance/allocation_roster_2026.json) and [matched statements](../research/refresh-finance/comparative79_research.json). The two Edmonton divisions are examples in the 79-authority comparison. Both Lloydminster divisions were excluded because funding and enrolment can cross provincial boundaries. The French text distinguishes reported expenses from inflation-adjusted amounts. No figures, calculations or source periods changed.
+
+## Review of terminology and meaning in both languages
+
+An independent AI reader read the openings first and then checked the complete English and French drafts. The reader understood the comparison as follows.
+
+> From 2018–19 to 2025–26, Alberta’s education spending per resident rose 4.7% in current dollars and fell 14.6% after inflation. The school comparisons measure expenses and allocations separately.
+
+A separate AI verifier checked the wording against the retained records. The fiscal records cover schools and post-secondary education. The 79 continuing school authorities reported expenses per pupil excluding amortization. Revised allocations use annual lists and preliminary 2025–26 enrolment. Budget 2026 compares a proposal for 2026–27 with a forecast for 2025–26.

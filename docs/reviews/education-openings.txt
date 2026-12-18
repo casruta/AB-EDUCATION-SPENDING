@@ -1,21 +1,21 @@
-5. When I adjusted for inflation, spending per resident fell 14.6% for Alberta’s schools and post-secondary institutions combined from 2018–19 to 2025–26.
-9. Spending per resident rose 4.7% in current dollars over the seven years.
-10. Across the same 79 Alberta school authorities in both years, reported expenses per pupil excluding amortization fell 1.3% after inflation from 2023–24 to 2024–25.
-11. Using each year’s list of school authorities and preliminary enrolment for 2025–26, I found that Alberta’s revised operating allocations per pupil rose 4.6% after inflation from 2024–25 to 2025–26.
-15. Population growth and rising prices both affect how much a larger education budget can buy.
+5. After I adjusted for inflation, spending per resident fell 14.6% from 2018–19 to 2025–26.
+9. Provincial education spending per resident rose 4.7% in current dollars over those seven years.
+10. Across the 79 Alberta school authorities I tracked in both years, expenses per pupil fell 1.3% after inflation from 2023–24 to 2024–25.
+11. Alberta’s revised operating allocations per pupil rose 4.6% after inflation from 2024–25 to 2025–26.
+15. Did Alberta’s education spending grow enough to cover both population growth and rising prices?
 19. The Government of Alberta reports actual education expenses in its annual accounts.
 21. I included public, separate, francophone and charter school authorities and counted children in Early Childhood Services.
-25. I divided annual education expenses by the average of the four quarterly population estimates for each April–March fiscal year.
-27. For each school year I divided expenses or allocations by the corresponding enrolment and used the September–August CPI.
-29. To measure how much spending had to grow to maintain purchasing power per resident, I multiplied the population growth factor by the price growth factor.
-35. Alberta’s total reported education spending rose from $14.85 billion in 2018–19 to $18.20 billion in 2025–26 in current Canadian dollars.
+25. For each fiscal year from April to March, I divided Alberta’s education expenses by its average population in April, July, October and the following January.
+27. For each school year, I divided expenses excluding amortization or operating allocations by the number of pupils those amounts covered.
+29. To calculate how much spending had to rise to maintain purchasing power per resident, I divided the final population by the initial population and did the same for the CPI.
+35. In current Canadian dollars, the Alberta government spent $14.85 billion on education in 2018–19 and $18.20 billion in 2025–26.
 39. With Alberta’s fiscal-year population up 17.1% and consumer prices up 22.5%, spending in current dollars had to rise 43.45% to maintain purchasing power per resident from 2018–19 to 2025–26.
 41. Education spending fell from $4,209 per resident in 2018–19 to $3,597 in 2025–26, measured in 2025 dollars.
-43. Statistics Canada’s narrower measure of primary and secondary education spending in Alberta fell from $2,529 per resident in reference year 2018 to a preliminary $1,998 in 2025, in 2025 dollars.
+43. Statistics Canada tracks primary and secondary education separately.
 49. Alberta added 745,673 residents between July 2019 and July 2026, including 388,206 residents in the two years to July 2024.
 51. Across all Alberta school systems, September enrolment rose from 745,770 students in 2021 to a preliminary 836,301 in 2025.
-55. Reported spending per pupil fell after inflation in both expense comparisons.
-65. In Budget 2026, the Alberta government proposed $10.755 billion for school operations excluding child care.
+55. School authorities reported lower expenses per pupil after inflation in each of the first two periods below.
+65. In Budget 2026, the Alberta government proposed $10.755 billion for school operations in 2026–27, excluding child care.
 67. The Alberta Teachers’ Association’s provincial ranking used school-board operating spending per student in 2022–23.
 69. Starting in 2025–26, the Alberta government uses weighted enrolment to calculate most school grants.
-73. The evidence check took place on December 1, 2026.
+73. I checked the evidence on December 1, 2026.

@@ -2,17 +2,17 @@
 
 ## Abstract
 
-When I adjusted for inflation, **spending per resident fell 14.6%** for Alberta’s schools and post-secondary institutions combined from 2018–19 to 2025–26. The Alberta government’s total education spending in current dollars grew faster than the population. For schools, I tracked spending per pupil by school authorities and funding per pupil from the provincial government separately.
+After I adjusted for inflation, **spending per resident fell 14.6%** from 2018–19 to 2025–26. In current dollars, Alberta’s spending on schools and post-secondary education grew faster than its population. For schools, I tracked expenses per pupil and provincial allocations per pupil separately.
 
 ## Key findings
 
-- Spending per resident rose **4.7% in current dollars** over the seven years.
-- Across the same 79 Alberta school authorities in both years, reported expenses per pupil excluding amortization fell **1.3% after inflation** from 2023–24 to 2024–25.
-- Using each year’s list of school authorities and preliminary enrolment for 2025–26, I found that Alberta’s revised operating allocations per pupil rose **4.6% after inflation** from 2024–25 to 2025–26. [Allocation data and methods][methods]
+- Provincial education spending per resident rose **4.7% in current dollars** over those seven years. Consumer prices rose **22.5%**.
+- Across the 79 Alberta school authorities I tracked in both years, expenses per pupil fell **1.3% after inflation** from 2023–24 to 2024–25. I excluded amortization.
+- Alberta’s revised operating allocations per pupil rose **4.6% after inflation** from 2024–25 to 2025–26. I used each year’s list of school authorities and preliminary enrolment for 2025–26. [Allocation data and methods][methods]
 
 ## Introduction
 
-Population growth and rising prices both affect how much a larger education budget can buy. I use 2018–19 as the baseline because it was the last full fiscal year before the United Conservative Party took office. The provincial comparison counts every resident. The school comparison counts only pupils enrolled in the school authorities whose finances I examined.
+Did Alberta’s education spending grow enough to cover both population growth and rising prices? I started with 2018–19, the last full fiscal year before the United Conservative Party took office. I counted every Albertan when I calculated provincial spending per resident. For the school comparisons, I counted only the pupils enrolled with the authorities whose finances I examined.
 
 ## Data sources
 
@@ -22,17 +22,17 @@ I included public, separate, francophone and charter school authorities and coun
 
 ## Statistical methods
 
-I divided annual education expenses by the average of the four quarterly population estimates for each April–March fiscal year. To express the result in 2025 dollars, I multiplied it by the ratio of the 2025 average CPI to that fiscal year’s average CPI. This adjustment measures general purchasing power. [Fiscal methods](docs/FISCAL_METHODS.md)
+For each fiscal year from April to March, I divided Alberta’s education expenses by its average population in April, July, October and the following January. To express spending in 2025 dollars, I multiplied the result by Alberta’s average CPI for calendar year 2025 and divided by its average CPI for the fiscal year. The CPI tracks prices consumers pay across the economy. School costs can change at a different rate. [Fiscal methods](docs/FISCAL_METHODS.md)
 
-For each school year I divided expenses or allocations by the corresponding enrolment and used the September–August CPI. I calculated each percentage change by dividing the difference between the two amounts by the earlier amount and multiplying by 100. [Per-pupil methods][methods]
+For each school year, I divided expenses excluding amortization or operating allocations by the number of pupils those amounts covered. I adjusted for inflation using Alberta’s average CPI from September to August. To calculate a percentage change, I divided the difference between the two amounts by the earlier amount and multiplied by 100. [Per-pupil methods][methods]
 
-To measure how much spending had to grow to maintain purchasing power per resident, I multiplied the population growth factor by the price growth factor. Each factor equals the final value divided by the initial value.
+To calculate how much spending had to rise to maintain purchasing power per resident, I divided the final population by the initial population and did the same for the CPI. I multiplied the two ratios, subtracted one and multiplied by 100.
 
 ## Results
 
 ### Spending per resident
 
-Alberta’s total reported education spending rose from **$14.85 billion in 2018–19 to $18.20 billion in 2025–26** in current Canadian dollars.
+In current Canadian dollars, the Alberta government spent **$14.85 billion on education in 2018–19 and $18.20 billion in 2025–26**.
 
 ![In 2025 dollars, Alberta’s education spending per resident fell from $4,209 in 2018–19 to $3,597 in 2025–26, down 14.6% overall, and rose slightly in the latest year.](plots/education_expense_per_resident.png)
 
@@ -40,7 +40,7 @@ Alberta’s total reported education spending rose from **$14.85 billion in 2018
 
 Education spending fell from **$4,209 per resident in 2018–19 to $3,597 in 2025–26**, measured in 2025 dollars. Spending per resident rose 1.6% after inflation in the final year alone.
 
-Statistics Canada’s narrower measure of primary and secondary education spending in Alberta fell from **$2,529 per resident in reference year 2018** to a preliminary **$1,998 in 2025**, in 2025 dollars. This measure covers provincial and local governments and excludes fixed-asset purchases and depreciation. [Statistics Canada spending data][statcan-finance] · [Scope and fiscal-year convention][finance-notes]
+Statistics Canada tracks primary and secondary education separately. In 2025 dollars, spending per resident in Alberta fell from **$2,529 in reference year 2018** to a preliminary **$1,998 in 2025**. Statistics Canada includes both provincial and local governments and excludes fixed-asset purchases and depreciation. [Statistics Canada spending data][statcan-finance] · [Scope and fiscal-year convention][finance-notes]
 
 ### Population growth
 
@@ -52,17 +52,17 @@ Across all Alberta school systems, September enrolment rose from **745,770 stude
 
 ### Funding per pupil
 
-Reported spending per pupil fell after inflation in both expense comparisons. For 2023–24 and 2024–25, I used financial statements from the same 79 school authorities, including the Edmonton School Division and the Edmonton Catholic Separate School Division. The last row shows what the Alberta government allocated for operations. The two allocation schedules cover different sets of school authorities.
+School authorities reported lower expenses per pupil after inflation in each of the first two periods below. For 2023–24 and 2024–25, I compared the same 79 authorities, including the Edmonton School Division and the Edmonton Catholic Separate School Division. The province allocated more per pupil for operations in 2025–26. Four charter school authorities joined the list that year. The allocations alone cannot tell me how much those authorities spent.
 
 | Measure | School years compared | Change after inflation |
 |---|---|---:|
 | School-authority expenses excluding amortization | 2018–19 to 2021–22 | −9.1% |
 | Reported expenses excluding amortization, 79 continuing authorities | 2023–24 to 2024–25 | −1.3% |
-| Revised provincial operating allocations, preliminary later enrolment | 2024–25 to 2025–26 | +4.6% |
+| Revised provincial operating allocations using preliminary 2025–26 enrolment | 2024–25 to 2025–26 | +4.6% |
 
 ### School funding measures
 
-In Budget 2026, the Alberta government proposed **$10.755 billion** for school operations excluding child care. In current dollars this was **7.2%** above the prior-year forecast at the time of the budget. [Government announcement][announcement] · [Budget 2026, pp. 78–79][budget]
+In Budget 2026, the Alberta government proposed **$10.755 billion** for school operations in 2026–27, excluding child care. In current dollars, that proposal exceeded the government’s forecast for 2025–26 by **7.2%**. [Government announcement][announcement] · [Budget 2026, pp. 78–79][budget]
 
 The Alberta Teachers’ Association’s provincial ranking used **school-board operating spending per student in 2022–23**. Statistics Canada reports that funding structures and fiscal periods vary by province. [ATA statement][ata] · [Statistics Canada comparability note][school-board-comparability]
 
@@ -70,7 +70,7 @@ Starting in 2025–26, the Alberta government uses weighted enrolment to calcula
 
 ## Disclosures
 
-The evidence check took place on December 1, 2026. I used AI assistance to organize and edit this report.
+I checked the evidence on December 1, 2026. I used AI assistance to organize and edit this report.
 
 [accounts]: https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/3d001693-e3c4-47ac-824c-604440df2eb0/download/goa-annual-report-2025-2026.pdf#page=14
 [operations]: https://open.alberta.ca/dataset/7714457c-7527-443a-a7db-dd8c1c8ead86/resource/3d001693-e3c4-47ac-824c-604440df2eb0/download/goa-annual-report-2025-2026.pdf#page=28
